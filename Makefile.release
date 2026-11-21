@@ -27,6 +27,7 @@ release: update_version make_package update_distfile
 	git tag v${VER}
 
 push_release:
+	git push origin
 	git push origin --tags
 	@echo "version updated to ${VER}"
 	@echo "updates pushed to origin."
