@@ -181,7 +181,8 @@ class IPAMDRequestHandler(http.server.BaseHTTPRequestHandler):
                 res['resource'] = "version"
                 res['status'] = "success"
                 res['records'] =  { 'ipamd': IPAMD_VERSION, 'libipam': ipam.VERSION,
-                                        'database': self.server.dbhandle.version() }
+                                        'database': ''}
+#                                        'database': self.server.dbhandle.version() }
             except Exception as e:
                 rc = 406
                 res['status'] = "error"
